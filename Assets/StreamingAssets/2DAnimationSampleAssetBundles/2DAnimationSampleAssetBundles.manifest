@@ -1,5 +1,7 @@
 ManifestFileVersion: 0
-CRC: 2048843229
+UnityVersion: 6000.3.22f1
+CRC: 653497416
+HashAppended: 0
 AssetBundleManifest:
   AssetBundleInfos:
     Info_0:

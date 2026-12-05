@@ -1,12 +1,16 @@
 ManifestFileVersion: 0
-CRC: 3015953537
+UnityVersion: 6000.3.22f1
+CRC: 3096534649
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 9a41e2b48585757ab51c39069f00c2d3
+    Hash: e97d92fc8897a20b032009eded8858d8
   TypeTreeHash:
     serializedVersion: 2
-    Hash: e087a2029d2db136f69f6fa26bed4ebc
+    Hash: aef9995fdafb8e9748cae94f177fd35b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f8792118daee7679218c5bc187bf5a97
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -17,7 +21,11 @@ ClassTypes:
   Script: {instanceID: 0}
 - Class: 213
   Script: {instanceID: 0}
-SerializeReferenceClassIdentifiers: []
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Unity.2D.Animation.Runtime
+  ClassName: UnityEngine.U2D.Animation.SpriteCategoryEntry
+- AssemblyName: Unity.2D.Animation.Runtime
+  ClassName: UnityEngine.U2D.Animation.SpriteLibCategory
 Assets:
 - Assets/Samples/2D Animation/5.0.3/Samples/5 SpriteSwap/Sprites/Rikr Poison.png
 - Assets/Samples/2D Animation/5.0.3/Samples/5 SpriteSwap/Sprite Library/Rikr Poison.asset
